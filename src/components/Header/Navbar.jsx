@@ -28,7 +28,7 @@ const Navbar = () => {
     { name: 'Home', href: '/', icon: <HiOutlineHome /> },
     { name: 'Products', href: '/products', icon: <HiOutlineShoppingBag /> },
     { name: 'AddProduct', href: '/Add-Product', icon: <HiOutlineCollection /> },
-    { name: 'Deals', href: '/deals', icon: <HiOutlineTag /> },
+
   ];
 
   // Click Outside Logic

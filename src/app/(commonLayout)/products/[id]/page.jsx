@@ -9,7 +9,7 @@ const { id } = await params;
     notFound();
   }
 
-const res = await fetch(`process.env.NEXT_PUBLIC_BASE_UR/api/products?id=${id}`);
+const res = await fetch(`${process.env.NEXT_PUBLIC_BASE_URL}/api/products?id=${id}`);
 
   if (!res.ok) {
     notFound();
