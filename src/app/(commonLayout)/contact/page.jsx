@@ -1,3 +1,11 @@
-export default function Contact() {
-    return <div>page</div>;
-}
+import React from 'react';
+
+const contact = () => {
+    return (
+        <div>
+            contact
+        </div>
+    );
+};
+
+export default contact;
